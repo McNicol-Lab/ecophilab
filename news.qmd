@@ -15,9 +15,9 @@ Updates from ecoϕlab and collaborators.
 
 From December 7 to 11, ecoϕlab joined colleagues in San Francisco for the AGU Fall Meeting (AGU26).
 
-![Attendees gathered in front of the big AGU sign at the Moscone Center.](images/news/agu26-group-agu-sign.jpg){fig-alt="Twelve conference attendees, eight standing and four kneeling, smiling in front of large blue AGU letters in the bright lobby of the Moscone Center."}
+![AI for Natural Methane working group members gathered in front of the big AGU sign at the Moscone Center.](images/news/agu26-group-agu-sign.jpg){fig-alt="Twelve conference attendees, eight standing and four kneeling, smiling in front of large blue AGU letters in the bright lobby of the Moscone Center."}
 
-The highlight of the week was Gavin McNicol's oral talk on Thursday, December 10, **B44B-02: *A New High-Resolution Wetland Surface Phenology Dataset (wetlsp v1.0): First Insights into Multi-Site Phenology Classes and Methane Flux Associations***, in the wetland biogeochemistry and ecohydrology session. Gavin was also a co-author on **B44B-03** (Rush et al.), a chamber CH₄ synthesis presented right after his talk in the same session, and on **B51A-02**, FLUXNET-CH₄ v2.0, on Friday morning. On Friday morning, lab member Michael Yonker presented a poster on prairie–savanna greenhouse gas fluxes, with Gavin as co-author.
+Highlights of the week included Gavin McNicol's oral talk on Thursday, December 10, **B44B-02: *A New High-Resolution Wetland Surface Phenology Dataset (wetlsp v1.0): First Insights into Multi-Site Phenology Classes and Methane Flux Associations***, in the wetland biogeochemistry and ecohydrology session, and lab member Michael Yonker's poster on Friday morning on prairie–savanna greenhouse gas fluxes, with Gavin as co-author. Gavin was also a co-author on **B44B-03** (Rush et al.), a chamber CH₄ synthesis presented right after his talk in the same session, and on **B51A-02**, FLUXNET-CH₄ v2.0, on Friday morning.
 
 Between sessions, there was plenty of time to catch up with collaborators at FLUXNET + Friends, the AI4NM gathering, the Global Carbon Project's 25th Anniversary celebration, and the Silver Lab reunion dinner, along with great sessions on temperate rainforests, remote sensing of forests, wetland biogeochemistry, and AI in science. The exhibit hall offered some fun science along the way, too.
 
