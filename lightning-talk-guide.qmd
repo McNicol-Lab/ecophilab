@@ -1,6 +1,6 @@
 ---
 title: "Preparing a 3-Minute Lightning Talk"
-subtitle: "A short guide for ecoφlab students"
+subtitle: "A short guide for UIC EAES students"
 toc: true
 toc-title: "On this page"
 sitemap: false
