@@ -1,0 +1,237 @@
+---
+title: "Preparing a GeoBurst Lightning Talk"
+subtitle: "A short guide for ecoφlab students"
+toc: true
+toc-title: "On this page"
+sitemap: false
+search: false
+format:
+  html:
+    include-in-header:
+      text: |
+        <meta name="robots" content="noindex, nofollow">
+        <style>
+        /* GeoBurst guide styling (this page only) */
+        .gb-glance {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+          gap: 0.75rem;
+          margin: 1rem 0 1.25rem;
+        }
+        .gb-stat {
+          background: #0c2220;
+          color: #f4eed8;
+          border-radius: 0.4rem;
+          padding: 0.85rem 0.9rem;
+          text-align: center;
+        }
+        .gb-stat .gb-num {
+          display: block;
+          font-family: "Trebuchet MS", sans-serif;
+          font-size: 1.7rem;
+          font-weight: 700;
+          color: #d5b267;
+          line-height: 1.1;
+        }
+        .gb-stat .gb-label {
+          display: block;
+          font-size: 0.95rem;
+          margin-top: 0.25rem;
+        }
+        .gb-print-tip {
+          font-size: 0.95rem;
+          color: #0c2220;
+          background: rgba(213, 178, 103, 0.25);
+          border-left: 4px solid #d5b267;
+          padding: 0.5rem 0.9rem;
+          border-radius: 0 0.35rem 0.35rem 0;
+          margin-bottom: 1rem;
+        }
+        .gb-adapt {
+          border: 2px solid #994215;
+          border-radius: 0.4rem;
+          padding: 0.9rem 1.1rem 0.4rem;
+          margin: 1.25rem 0 1.5rem;
+          background: #fff;
+        }
+        .gb-adapt .gb-adapt-title {
+          font-family: "Trebuchet MS", sans-serif;
+          color: #994215;
+          font-weight: 700;
+          font-size: 1.15rem;
+          margin: 0 0 0.4rem;
+        }
+        .gb-adapt ol { margin-bottom: 0.6rem; }
+        .callout-note, .callout {
+          border-left-color: #c08a34;
+        }
+        h2 { color: #0c2220; border-bottom: 2px solid #c08a34; padding-bottom: 0.2rem; margin-top: 2rem; }
+        h3 { color: #0c2220; }
+        table.gb-blueprint { font-size: 0.97rem; }
+        table.gb-blueprint th { background: #0c2220; color: #f4eed8; }
+        table.gb-blueprint td:first-child { font-weight: 700; color: #994215; text-align: center; }
+        table.gb-blueprint td:nth-child(2) { white-space: nowrap; font-variant-numeric: tabular-nums; }
+        table.gb-blueprint tbody tr:nth-child(even) { background: rgba(244, 238, 216, 0.45); }
+        ul.task-list { list-style: none; padding-left: 0.25rem; }
+        ul.task-list li { margin-bottom: 0.35rem; }
+        .gb-footer-note {
+          margin-top: 2rem;
+          padding: 0.8rem 1rem;
+          background: #f4eed8;
+          border-radius: 0.4rem;
+          color: #0c2220;
+        }
+
+        /* Print / Save as PDF */
+        @media print {
+          @page { margin: 1.4cm; }
+          header#quarto-header, .navbar, #quarto-sidebar-toc-left, #quarto-margin-sidebar,
+          nav[role="doc-toc"], .quarto-title-meta, footer, .nav-footer, .quarto-search,
+          #quarto-back-to-top, .anchorjs-link, .gb-print-tip { display: none !important; }
+          body { background: #fff !important; color: #000 !important; font-size: 10.5pt; }
+          main, #quarto-content, .page-columns, .content { grid-template-columns: 1fr !important; margin: 0 !important; padding: 0 !important; max-width: 100% !important; }
+          #quarto-document-content { grid-column: 1 / -1 !important; }
+          h1, h2, h3, p, li, td, th { color: #0c2220 !important; }
+          h2, h3, h2 + p, h3 + p { break-after: avoid; page-break-after: avoid; }
+          #blueprint { break-before: page; page-break-before: always; }
+          ul.task-list li input[type="checkbox"] {
+            -webkit-appearance: none; appearance: none;
+            width: 0.85em; height: 0.85em; margin: 0 0.6em 0 0;
+            border: 1.5px solid #0c2220; border-radius: 2px; background: #fff;
+            vertical-align: -0.05em;
+          }
+          #reference, #reference + p, .gb-footer-note { break-inside: avoid; }
+          .gb-footer-note { break-before: avoid; }
+          h2 { margin-top: 1.1rem; }
+          table, figure, .callout, .gb-adapt, .gb-glance, .gb-stat, .gb-footer-note,
+          ul.task-list, ul.task-list li, tr, blockquote { break-inside: avoid; page-break-inside: avoid; }
+          .gb-stat { background: #0c2220 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+          .gb-stat .gb-num { color: #d5b267 !important; }
+          .gb-stat .gb-label { color: #f4eed8 !important; }
+          table.gb-blueprint th { background: #0c2220 !important; color: #f4eed8 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+          table.gb-blueprint tbody tr:nth-child(even), .gb-footer-note { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+          a { color: #0c2220 !important; text-decoration: underline; }
+          a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; word-break: break-all; }
+        }
+        </style>
+---
+
+::: {.gb-print-tip}
+**Print / save as a PDF handout:** press **Cmd+P** (Mac) or **Ctrl+P** (Windows), then choose **Save as PDF**. The navigation and sidebar are left off the printed version automatically.
+:::
+
+An AGU **GeoBurst** talk is a fast, focused way to share your science: five minutes, ten slides, and no clicker. This guide gives you a slide-by-slide plan, design rules, and a rehearsal checklist so you can walk in confident.
+
+## Format at a glance {#format}
+
+::: {.gb-glance}
+::: {.gb-stat}
+[5 min]{.gb-num}
+[total talk length]{.gb-label}
+:::
+::: {.gb-stat}
+[10]{.gb-num}
+[slides, exactly]{.gb-label}
+:::
+::: {.gb-stat}
+[30 s]{.gb-num}
+[per slide, auto-advancing]{.gb-label}
+:::
+::: {.gb-stat}
+[+ poster]{.gb-num}
+[follow-up session for Q&A]{.gb-label}
+:::
+:::
+
+- **No manual control.** Slides advance every 30 seconds on their own, so you can't linger, go back, or skip ahead.
+- **Rapid, engaging storytelling.** The goal is to hook the audience and share your key message, not to cover every detail.
+- **Deeper discussion happens at your poster.** At AGU, the GeoBurst talk is paired with a follow-up poster session, so details, caveats, and questions can wait for the poster hall.
+
+::: {.gb-adapt}
+<p class="gb-adapt-title">Adapting to 3 minutes</p>
+
+The same pacing (30 seconds per slide) scales straight down to **6 slides in 3 minutes**:
+
+1. **Title & Hook**
+2. **Why It Matters**
+3. **Question & Approach**
+4. **Key Result 1**
+5. **Key Result 2 / Meaning**
+6. **Take-Home & Contact**
+:::
+
+## 10-slide blueprint (0:00–5:00) {#blueprint}
+
+Aim for about **60–75 spoken words per slide**, which leaves a 3–5 second buffer before the slide advances.
+
+| # | Time | Role | What to put on the slide |
+|:-:|:-----|:-----|:-------------------------|
+| 1 | 0:00–0:30 | **Title & Hook** | Who you are, plus the big question in one punchy sentence. |
+| 2 | 0:30–1:00 | **Context / Why It Matters** | The gap or the stakes. Make it visual, not a wall of text. |
+| 3 | 1:00–1:30 | **Research Question / Goal** | One clear question or hypothesis. |
+| 4 | 1:30–2:00 | **Approach / Site / Methods** | A conceptual diagram, map, or field photo. Skip dense equations and tables. |
+| 5 | 2:00–2:30 | **Key Finding 1** | One clean figure with a takeaway title. |
+| 6 | 2:30–3:00 | **Key Finding 2** | A second angle, comparison, or mechanism. One clean figure. |
+| 7 | 3:00–3:30 | **Synthesis / What It Means** | Connect the findings back to your question. |
+| 8 | 3:30–4:00 | **Broader Implications / Next Steps** | Why the field should care, and what comes next. |
+| 9 | 4:00–4:30 | **Open Questions / Poster Teaser** | What you'd love feedback on, or what to see at your poster. |
+| 10 | 4:30–5:00 | **Take-Home Message & Contact** | One memorable sentence, acknowledgments, and your email, a QR code, or your poster number. |
+
+: {.gb-blueprint}
+
+## Slide design rules for auto-advancing talks {#design}
+
+- **Use 16:9 widescreen, high contrast, and sans-serif fonts.** Keep body text at **24 pt or larger** and titles at **36 pt or larger**.
+- **One idea or one figure per slide.** Slides should reinforce your spoken story, not repeat a script.
+- **Make each slide stand alone.** The audience loses the previous slide the moment it advances.
+- **Skip** dense tables, multi-panel figures, animations, transitions, and embedded videos. They fight the 30-second timer.
+- **Give figures takeaway titles.** "Wetland CH₄ peaks after spring thaw" tells the audience the point faster than "Figure 2."
+- **Keep detail for the poster.** Nuance, statistics, and extra panels belong in the poster hall.
+
+::: {.callout-note}
+## Pro tip
+If one key figure needs 60 seconds, **split it across two consecutive slides**. For example, show the axes and setup on Slide 5, then highlight the key pattern on Slide 6. That way you don't have to rush.
+:::
+
+## Setting up 30-second auto-advance for rehearsal {#setup}
+
+Practising with the real timing is the best way to prepare. Here's how to set it up:
+
+**PowerPoint**
+
+1. Open the **Transitions** tab.
+2. Under *Advance Slide*, **uncheck** "On Mouse Click" and **check** "After", then set it to **00:30.00**.
+3. Click **Apply to All**. Start the slide show to rehearse.
+
+**Google Slides**
+
+1. Go to **File → Share → Publish to web**.
+2. Choose **Auto-advance slides: every 30 seconds**, then click **Publish** and open the published link to rehearse.
+3. Or, while presenting normally, keep a separate 30-second interval timer running and advance on each beep.
+
+**Keynote**
+
+1. Open the **Document** panel and set **Presentation Type** to **Self-Playing**.
+2. Set **Transition Delay** to **30 s** (and apply the same timing to every slide).
+3. Play the slideshow to rehearse.
+
+## Rehearsal & delivery checklist {#checklist}
+
+- [ ] I have **exactly 10 slides** (or 6 for a 3-minute talk).
+- [ ] Each slide has about **60–75 words** of script (~130–150 words per minute), leaving a **3–5 second breathing buffer** before the slide advances.
+- [ ] I wrote out or outlined what I'll say on each slide, and each slide stands on its own.
+- [ ] I rehearsed **out loud with the timer running**, **3–5 times**.
+- [ ] If I ran over, I **cut words rather than speaking faster**.
+- [ ] I practised my **transitions** between slides so each flip feels intentional, not like I got cut off.
+- [ ] I have a clear **take-home sentence** and my **contact info / poster number** on the last slide.
+- [ ] I checked the venue's file requirements (**PDF or PPTX**) and tested that fonts, figures, and colors display correctly.
+- [ ] I'll **arrive early** to check the setup and the timing.
+- [ ] If there's a poster session, my poster covers the details and I know how to point people to it.
+
+## Official AGU reference {#reference}
+
+Presenting at an AGU meeting? Check [AGU Presenter Resources](https://www.agu.org/annual-meeting/present/presenter-resources) for the current GeoBurst format, upload instructions, and poster requirements, and follow any template AGU sends to accepted presenters.
+
+::: {.gb-footer-note}
+**Need a printed copy?** Press **Cmd+P** / **Ctrl+P** and choose **Save as PDF**. Good luck, and have fun with it!
+:::
