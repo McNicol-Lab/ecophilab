@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Preparing a GeoBurst Lightning Talk</title>
+<title>Preparing a 3-Minute Lightning Talk</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -74,7 +74,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <meta name="robots" content="noindex, nofollow">
 <style>
-/* GeoBurst guide styling (this page only) */
+/* Lightning talk guide styling (this page only) */
 .gb-glance {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
@@ -155,15 +155,15 @@ ul.task-list li { margin-bottom: 0.35rem; }
   main, #quarto-content, .page-columns, .content { grid-template-columns: 1fr !important; margin: 0 !important; padding: 0 !important; max-width: 100% !important; }
   #quarto-document-content { grid-column: 1 / -1 !important; }
   h1, h2, h3, p, li, td, th { color: #0c2220 !important; }
-  h2, h3, h2 + p, h3 + p { break-after: avoid; page-break-after: avoid; }
-  #blueprint { break-before: page; page-break-before: always; }
+  h2, h3, h2 + p, h3 + p, p:has(> strong:only-child) { break-after: avoid; page-break-after: avoid; }
   ul.task-list li input[type="checkbox"] {
     -webkit-appearance: none; appearance: none;
     width: 0.85em; height: 0.85em; margin: 0 0.6em 0 0;
     border: 1.5px solid #0c2220; border-radius: 2px; background: #fff;
     vertical-align: -0.05em;
   }
-  #reference, #reference + p, .gb-footer-note { break-inside: avoid; }
+  #setup { break-before: page; page-break-before: always; }
+  .gb-footer-note { break-inside: avoid; }
   .gb-footer-note { break-before: avoid; }
   h2 { margin-top: 1.1rem; }
   table, figure, .callout, .gb-adapt, .gb-glance, .gb-stat, .gb-footer-note,
@@ -420,11 +420,10 @@ ul.task-list li { margin-bottom: 0.35rem; }
    
   <ul>
   <li><a href="#format" id="toc-format" class="nav-link active" data-scroll-target="#format">Format at a glance</a></li>
-  <li><a href="#blueprint" id="toc-blueprint" class="nav-link" data-scroll-target="#blueprint">10-slide blueprint (0:00–5:00)</a></li>
-  <li><a href="#design" id="toc-design" class="nav-link" data-scroll-target="#design">Slide design rules for auto-advancing talks</a></li>
+  <li><a href="#blueprint" id="toc-blueprint" class="nav-link" data-scroll-target="#blueprint">6-slide blueprint (0:00–3:00)</a></li>
+  <li><a href="#design" id="toc-design" class="nav-link" data-scroll-target="#design">Slide design rules for lightning talks</a></li>
   <li><a href="#setup" id="toc-setup" class="nav-link" data-scroll-target="#setup">Setting up 30-second auto-advance for rehearsal</a></li>
   <li><a href="#checklist" id="toc-checklist" class="nav-link" data-scroll-target="#checklist">Rehearsal &amp; delivery checklist</a></li>
-  <li><a href="#reference" id="toc-reference" class="nav-link" data-scroll-target="#reference">Official AGU reference</a></li>
   </ul>
 </nav>
     </div>
@@ -434,7 +433,7 @@ ul.task-list li { margin-bottom: 0.35rem; }
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Preparing a GeoBurst Lightning Talk</h1>
+<h1 class="title">Preparing a 3-Minute Lightning Talk</h1>
 <p class="subtitle lead">A short guide for ecoφlab students</p>
 </div>
 
@@ -455,46 +454,32 @@ ul.task-list li { margin-bottom: 0.35rem; }
 <div class="gb-print-tip">
 <p><strong>Print / save as a PDF handout:</strong> press <strong>Cmd+P</strong> (Mac) or <strong>Ctrl+P</strong> (Windows), then choose <strong>Save as PDF</strong>. The navigation and sidebar are left off the printed version automatically.</p>
 </div>
-<p>An AGU <strong>GeoBurst</strong> talk is a fast, focused way to share your science: five minutes, ten slides, and no clicker. This guide gives you a slide-by-slide plan, design rules, and a rehearsal checklist so you can walk in confident.</p>
+<p>A <strong>3-minute lightning talk</strong> is a fast, focused way to share your science: three minutes, six slides, and a clear take-home message. This guide gives you a slide-by-slide plan, design rules, and a rehearsal checklist so you can walk in confident.</p>
 <section id="format" class="level2">
 <h2 class="anchored" data-anchor-id="format">Format at a glance</h2>
 <div class="gb-glance">
 <div class="gb-stat">
-<p><span class="gb-num">5 min</span> <span class="gb-label">total talk length</span></p>
+<p><span class="gb-num">3 min</span> <span class="gb-label">total talk time</span></p>
 </div>
 <div class="gb-stat">
-<p><span class="gb-num">10</span> <span class="gb-label">slides, exactly</span></p>
+<p><span class="gb-num">6 slides</span> <span class="gb-label">exact count</span></p>
 </div>
 <div class="gb-stat">
-<p><span class="gb-num">30 s</span> <span class="gb-label">per slide, auto-advancing</span></p>
+<p><span class="gb-num">30 s</span> <span class="gb-label">auto-advance per slide</span></p>
 </div>
 <div class="gb-stat">
-<p><span class="gb-num">+ poster</span> <span class="gb-label">follow-up session for Q&amp;A</span></p>
+<p><span class="gb-num">~60–75 words</span> <span class="gb-label">spoken per slide (~360–450 total)</span></p>
 </div>
 </div>
 <ul>
-<li><strong>No manual control.</strong> Slides advance every 30 seconds on their own, so you can’t linger, go back, or skip ahead.</li>
+<li><strong>Timed pacing.</strong> Plan on 30 seconds per slide. If your slides auto-advance, you can’t linger, go back, or skip ahead, so practise to the clock.</li>
 <li><strong>Rapid, engaging storytelling.</strong> The goal is to hook the audience and share your key message, not to cover every detail.</li>
-<li><strong>Deeper discussion happens at your poster.</strong> At AGU, the GeoBurst talk is paired with a follow-up poster session, so details, caveats, and questions can wait for the poster hall.</li>
+<li><strong>One clear take-home.</strong> Listeners should leave remembering a single sentence about what you found and why it matters.</li>
 </ul>
-<div class="gb-adapt">
-<p class="gb-adapt-title">
-Adapting to 3 minutes
-</p>
-<p>The same pacing (30 seconds per slide) scales straight down to <strong>6 slides in 3 minutes</strong>:</p>
-<ol type="1">
-<li><strong>Title &amp; Hook</strong></li>
-<li><strong>Why It Matters</strong></li>
-<li><strong>Question &amp; Approach</strong></li>
-<li><strong>Key Result 1</strong></li>
-<li><strong>Key Result 2 / Meaning</strong></li>
-<li><strong>Take-Home &amp; Contact</strong></li>
-</ol>
-</div>
 </section>
 <section id="blueprint" class="level2">
-<h2 class="anchored" data-anchor-id="blueprint">10-slide blueprint (0:00–5:00)</h2>
-<p>Aim for about <strong>60–75 spoken words per slide</strong>, which leaves a 3–5 second buffer before the slide advances.</p>
+<h2 class="anchored" data-anchor-id="blueprint">6-slide blueprint (0:00–3:00)</h2>
+<p>Aim for about <strong>60–75 spoken words per slide</strong>, which leaves a 3–5 second buffer before moving on.</p>
 <table class="gb-blueprint caption-top table">
 <colgroup>
 <col style="width: 7%">
@@ -504,10 +489,10 @@ Adapting to 3 minutes
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">#</th>
+<th style="text-align: center;">Slide</th>
 <th style="text-align: left;">Time</th>
 <th style="text-align: left;">Role</th>
-<th style="text-align: left;">What to put on the slide</th>
+<th style="text-align: left;">What goes on the slide</th>
 </tr>
 </thead>
 <tbody>
@@ -515,74 +500,49 @@ Adapting to 3 minutes
 <td style="text-align: center;">1</td>
 <td style="text-align: left;">0:00–0:30</td>
 <td style="text-align: left;"><strong>Title &amp; Hook</strong></td>
-<td style="text-align: left;">Who you are, plus the big question in one punchy sentence.</td>
+<td style="text-align: left;">Who you are, your title, and one punchy sentence framing the big question.</td>
 </tr>
 <tr class="even">
 <td style="text-align: center;">2</td>
 <td style="text-align: left;">0:30–1:00</td>
-<td style="text-align: left;"><strong>Context / Why It Matters</strong></td>
-<td style="text-align: left;">The gap or the stakes. Make it visual, not a wall of text.</td>
+<td style="text-align: left;"><strong>Context &amp; Why It Matters</strong></td>
+<td style="text-align: left;">The gap or stakes; lean on a clean visual instead of a wall of text.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: center;">3</td>
 <td style="text-align: left;">1:00–1:30</td>
-<td style="text-align: left;"><strong>Research Question / Goal</strong></td>
-<td style="text-align: left;">One clear question or hypothesis.</td>
+<td style="text-align: left;"><strong>Question &amp; Approach</strong></td>
+<td style="text-align: left;">Your core research question or hypothesis and how you tackled it (map, field photo, or simple conceptual diagram).</td>
 </tr>
 <tr class="even">
 <td style="text-align: center;">4</td>
 <td style="text-align: left;">1:30–2:00</td>
-<td style="text-align: left;"><strong>Approach / Site / Methods</strong></td>
-<td style="text-align: left;">A conceptual diagram, map, or field photo. Skip dense equations and tables.</td>
+<td style="text-align: left;"><strong>Key Finding 1</strong></td>
+<td style="text-align: left;">One clean figure with a takeaway title showing your main result.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: center;">5</td>
 <td style="text-align: left;">2:00–2:30</td>
-<td style="text-align: left;"><strong>Key Finding 1</strong></td>
-<td style="text-align: left;">One clean figure with a takeaway title.</td>
+<td style="text-align: left;"><strong>Key Finding 2 / What It Means</strong></td>
+<td style="text-align: left;">A second angle or mechanism, or how your finding answers the question and why it matters.</td>
 </tr>
 <tr class="even">
 <td style="text-align: center;">6</td>
 <td style="text-align: left;">2:30–3:00</td>
-<td style="text-align: left;"><strong>Key Finding 2</strong></td>
-<td style="text-align: left;">A second angle, comparison, or mechanism. One clean figure.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: center;">7</td>
-<td style="text-align: left;">3:00–3:30</td>
-<td style="text-align: left;"><strong>Synthesis / What It Means</strong></td>
-<td style="text-align: left;">Connect the findings back to your question.</td>
-</tr>
-<tr class="even">
-<td style="text-align: center;">8</td>
-<td style="text-align: left;">3:30–4:00</td>
-<td style="text-align: left;"><strong>Broader Implications / Next Steps</strong></td>
-<td style="text-align: left;">Why the field should care, and what comes next.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: center;">9</td>
-<td style="text-align: left;">4:00–4:30</td>
-<td style="text-align: left;"><strong>Open Questions / Poster Teaser</strong></td>
-<td style="text-align: left;">What you’d love feedback on, or what to see at your poster.</td>
-</tr>
-<tr class="even">
-<td style="text-align: center;">10</td>
-<td style="text-align: left;">4:30–5:00</td>
-<td style="text-align: left;"><strong>Take-Home Message &amp; Contact</strong></td>
-<td style="text-align: left;">One memorable sentence, acknowledgments, and your email, a QR code, or your poster number.</td>
+<td style="text-align: left;"><strong>Take-Home &amp; Follow-Up</strong></td>
+<td style="text-align: left;">One memorable takeaway sentence, acknowledgments, and contact, QR, or poster details.</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="design" class="level2">
-<h2 class="anchored" data-anchor-id="design">Slide design rules for auto-advancing talks</h2>
+<h2 class="anchored" data-anchor-id="design">Slide design rules for lightning talks</h2>
 <ul>
 <li><strong>Use 16:9 widescreen, high contrast, and sans-serif fonts.</strong> Keep body text at <strong>24 pt or larger</strong> and titles at <strong>36 pt or larger</strong>.</li>
 <li><strong>One idea or one figure per slide.</strong> Slides should reinforce your spoken story, not repeat a script.</li>
-<li><strong>Make each slide stand alone.</strong> The audience loses the previous slide the moment it advances.</li>
-<li><strong>Skip</strong> dense tables, multi-panel figures, animations, transitions, and embedded videos. They fight the 30-second timer.</li>
+<li><strong>Make each slide stand alone.</strong> The audience may lose the previous slide as soon as you move on.</li>
+<li><strong>Skip</strong> dense tables, multi-panel figures, animations, transitions, and embedded videos. They fight the 30-second pace.</li>
 <li><strong>Give figures takeaway titles.</strong> “Wetland CH₄ peaks after spring thaw” tells the audience the point faster than “Figure 2.”</li>
-<li><strong>Keep detail for the poster.</strong> Nuance, statistics, and extra panels belong in the poster hall.</li>
 </ul>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -594,7 +554,7 @@ Adapting to 3 minutes
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>If one key figure needs 60 seconds, <strong>split it across two consecutive slides</strong>. For example, show the axes and setup on Slide 5, then highlight the key pattern on Slide 6. That way you don’t have to rush.</p>
+<p>If one key figure needs 60 seconds, <strong>split it across two consecutive slides</strong>. For example, show the axes and setup on Slide 4, then highlight the key pattern on Slide 5. That way you don’t have to rush.</p>
 </div>
 </div>
 </section>
@@ -623,21 +583,16 @@ Adapting to 3 minutes
 <section id="checklist" class="level2">
 <h2 class="anchored" data-anchor-id="checklist">Rehearsal &amp; delivery checklist</h2>
 <ul class="task-list">
-<li><label><input type="checkbox">I have <strong>exactly 10 slides</strong> (or 6 for a 3-minute talk).</label></li>
-<li><label><input type="checkbox">Each slide has about <strong>60–75 words</strong> of script (~130–150 words per minute), leaving a <strong>3–5 second breathing buffer</strong> before the slide advances.</label></li>
+<li><label><input type="checkbox">I have <strong>exactly 6 slides</strong> for my 3-minute talk.</label></li>
+<li><label><input type="checkbox">Each slide has about <strong>60–75 words</strong> of script (~130–150 words per minute, ~360–450 words total), leaving a <strong>3–5 second breathing buffer</strong> before moving on.</label></li>
 <li><label><input type="checkbox">I wrote out or outlined what I’ll say on each slide, and each slide stands on its own.</label></li>
-<li><label><input type="checkbox">I rehearsed <strong>out loud with the timer running</strong>, <strong>3–5 times</strong>.</label></li>
+<li><label><input type="checkbox">I rehearsed <strong>out loud with the timer running</strong>, <strong>3–5 times</strong>, finishing within <strong>3 minutes</strong>.</label></li>
 <li><label><input type="checkbox">If I ran over, I <strong>cut words rather than speaking faster</strong>.</label></li>
-<li><label><input type="checkbox">I practised my <strong>transitions</strong> between slides so each flip feels intentional, not like I got cut off.</label></li>
+<li><label><input type="checkbox">I practised my <strong>transitions</strong> between slides so each change feels intentional, not rushed.</label></li>
 <li><label><input type="checkbox">I have a clear <strong>take-home sentence</strong> and my <strong>contact info / poster number</strong> on the last slide.</label></li>
 <li><label><input type="checkbox">I checked the venue’s file requirements (<strong>PDF or PPTX</strong>) and tested that fonts, figures, and colors display correctly.</label></li>
 <li><label><input type="checkbox">I’ll <strong>arrive early</strong> to check the setup and the timing.</label></li>
-<li><label><input type="checkbox">If there’s a poster session, my poster covers the details and I know how to point people to it.</label></li>
 </ul>
-</section>
-<section id="reference" class="level2">
-<h2 class="anchored" data-anchor-id="reference">Official AGU reference</h2>
-<p>Presenting at an AGU meeting? Check <a href="https://www.agu.org/annual-meeting/present/presenter-resources">AGU Presenter Resources</a> for the current GeoBurst format, upload instructions, and poster requirements, and follow any template AGU sends to accepted presenters.</p>
 <div class="gb-footer-note">
 <p><strong>Need a printed copy?</strong> Press <strong>Cmd+P</strong> / <strong>Ctrl+P</strong> and choose <strong>Save as PDF</strong>. Good luck, and have fun with it!</p>
 </div>
